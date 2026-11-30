@@ -127,7 +127,14 @@
     },
     "SCL": {
       "label": "Softcore Ladder",
-      "items": [],
+      "items": [
+        "Arach",
+        "Warcries skiller",
+        "BK / Soj",
+        "Barb Torch",
+        "Ist, Io, Lem + 3 BO base",
+        "5+ BO magic/rare helmet"
+      ],
       "help": [],
       "kicker": "",
       "tagline": "Full games. No hustle. No hassle.",
